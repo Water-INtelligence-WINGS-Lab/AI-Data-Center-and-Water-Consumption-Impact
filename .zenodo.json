@@ -1,0 +1,35 @@
+{
+  "title": "Data and code for “When the Cloud Comes to Town: AI Data-Centre Water Demand and Utility Capacity”",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Akinade, Basit A.",
+      "affiliation": "The University of Alabama"
+    },
+    {
+      "name": "Amanambu, Amobichukwu C.",
+      "affiliation": "The University of Alabama"
+    },
+    {
+      "name": "Frame, Jonathan M.",
+      "affiliation": "The University of Alabama"
+    },
+    {
+      "name": "Ren, Shaolei",
+      "affiliation": "University of California, Riverside"
+    }
+  ],
+  "description": "<p>This dataset accompanies the study <em>When the Cloud Comes to Town: AI Data-Centre Water Demand and Utility Capacity</em>. It documents how peak water consumption and peak withdrawal compare with utility capacity or supply in ten US data-centre cases.</p><p>The archive includes the classification of 104 review sources, site inputs and their sources, the capacity selected for each case, community comparisons, and results for Water Consumption Impact (WCI) and Peak Delivery Load Ratio (PDLR). It also includes alternative scenarios, sensitivity and uncertainty analyses, validation results, a calculation workbook and Python scripts for the analysis and figures.</p><p>Each comparison depends on the stated capacity, service boundary and assumptions. See README.md and the documentation in docs/ before comparing sites. The MIT licence applies to the code. Third-party materials retain their original terms. External source documents are cited and are excluded from this archive.</p>",
+  "keywords": [
+    "AI data centres",
+    "Water consumption",
+    "Water withdrawal",
+    "Water supply",
+    "Utility capacity",
+    "Water Consumption Impact",
+    "Peak Delivery Load Ratio"
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng"
+}
